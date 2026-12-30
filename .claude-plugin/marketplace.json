@@ -1,0 +1,13 @@
+{
+  "name": "kojirock5260",
+  "owner": {
+    "name": "kojirock5260"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-guardrails",
+      "source": "./",
+      "description": "Claude Code の hook 集と sandbox・permissions の推奨設定。リモートを消す操作、取ってきたスクリプトの実行、秘密を含む commit・push を止める"
+    }
+  ]
+}

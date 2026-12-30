@@ -1,0 +1,15 @@
+# prompt-check が gitleaks に渡す設定。gitleaks の既定のルールに、パスワード入りの接続 URL を足す。
+# 設定を明示して渡すと、作業中のリポジトリの .gitleaks.toml と環境変数 GITLEAKS_CONFIG は読まれない。
+[extend]
+useDefault = true
+
+# scheme://user:password@host の password。既定のルールには無い。
+# 見本のパスワード（password・postgres など）で止めないよう、生成された値に見えるものだけを対象にする
+# （ばらつきの基準は、既定の generic-api-key と同じ 3.5）。
+[[rules]]
+id = "url-password"
+description = "パスワード入りの接続 URL"
+regex = '''(?i)\b[a-z][a-z0-9+.-]*://[^\s:/@]+:([^\s@/?#]+)@[^\s/]+'''
+secretGroup = 1
+entropy = 3.5
+keywords = ["://"]

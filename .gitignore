@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# plugin の導入時に開発用の依存が自動で入らないよう、ロックファイルは置かない
+package-lock.json

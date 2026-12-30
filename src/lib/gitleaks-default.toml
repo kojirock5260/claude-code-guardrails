@@ -1,0 +1,4 @@
+# output-secret-mask が gitleaks に渡す設定。gitleaks の既定のルールをそのまま使う。
+# 設定を明示して渡すと、作業中のリポジトリの .gitleaks.toml と環境変数 GITLEAKS_CONFIG は読まれない。
+[extend]
+useDefault = true

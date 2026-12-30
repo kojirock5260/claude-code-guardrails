@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-guardrails",
+  "description": "Claude Code の hook 集と sandbox・permissions の推奨設定。リモートを消す操作、取ってきたスクリプトの実行、秘密を含む commit・push を止める",
+  "version": "1.0.0",
+  "author": {
+    "name": "kojirock5260"
+  },
+  "repository": "https://github.com/kojirock5260/claude-code-guardrails",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "hooks",
+    "secrets",
+    "guard"
+  ]
+}
